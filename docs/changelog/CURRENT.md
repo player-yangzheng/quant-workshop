@@ -1,4 +1,6 @@
 # 当前工作
+2026-12-15 · [019 后端目录整理](../../specs/019-backend-layout/acceptance.md) Python 业务模块移入 `workshop/`。新模块入口与原服务入口均通过本机验证。
+
 2026-12-15 · [018 公开仓库迁移](../../specs/018-public-source-cleanup/acceptance.md) 量化工坊已在 GitHub 同名新仓库公开。新历史从审查后的源码开始，展示页保留使用指南和三张实际运行截图。
 
 2026-12-15 · [018 可公开源码与第三方许可边界](../../specs/018-public-source-cleanup/acceptance.md) Fupan 源码已从 GitHub 主分支历史移除。经身份验证仍可按旧提交哈希读取已移除的文件，现有仓库保持私有。量化工坊在本机运行，旧部署脚本来自 Fupan 上游。

@@ -54,6 +54,19 @@ cd quant-workshop
 
 项目用于学习和历史研究。模拟按所用数据、交易规则和费用假设计算，应用没有实盘下单功能。
 
+## 代码结构
+
+| 目录 | 内容 |
+| --- | --- |
+| [workshop](workshop/) | Python 服务入口、API 和每日简报 |
+| [workshop/market](workshop/market/) | 行情源、K 线计算、市场复盘 |
+| [workshop/research](workshop/research/) | 因子公式与历史事件回测 |
+| [workshop/strategy](workshop/strategy/) | 个股信号、板块轮动与组合回放 |
+| [workshop/assistant](workshop/assistant/) | 随页问答与实验设计 |
+| [src](src/) | React 界面与图表 |
+| [apps](apps/) | 可独立启动的 QuantLab 和 Fupan3x1 |
+| [tests](tests/) | 后端单元测试与前端测试 |
+
 ## 许可
 
 量化工坊采用 [MIT License](LICENSE)。独立看板 [Fupan3x1](https://github.com/jvfox/fupan_3x1) 保留其 [MIT 许可及版权声明](apps/Fupan3x1/LICENSE)。本机行情档案、回测结果和密钥保存在 Git 忽略的路径中。

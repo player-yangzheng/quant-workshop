@@ -1,4 +1,4 @@
-import formulas from '../formulas.json'
+import formulas from '../workshop/research/formulas.json'
 
 export const groups = ['波动率', '量价关系', '趋势动量', '反转', '相对位置', '行业中性']
 const labels = `

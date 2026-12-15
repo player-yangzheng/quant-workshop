@@ -5,7 +5,6 @@ from contextlib import closing, asynccontextmanager, suppress
 from datetime import datetime, timedelta
 import json
 import os
-from pathlib import Path
 import re
 import sqlite3
 import sys
@@ -14,10 +13,11 @@ import requests
 from starlette.concurrency import run_in_threadpool
 from starlette.responses import JSONResponse
 
-import coach
-import feeds
+from .assistant import coach
+from .market import feeds
+from .paths import ROOT
 
-DB = Path(__file__).resolve().parent / 'data' / 'briefs' / 'archive.sqlite'
+DB = ROOT / 'data' / 'briefs' / 'archive.sqlite'
 REPORTS = '东方财富行业研报'
 SOURCES = ('新浪财经', '东方财富', REPORTS)
 FMT = '%Y-%m-%d %H:%M:%S'

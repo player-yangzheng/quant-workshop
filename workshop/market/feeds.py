@@ -2,7 +2,6 @@
 from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timedelta, timezone
 from html import unescape
-from pathlib import Path
 from threading import Lock
 import json
 import math
@@ -11,8 +10,10 @@ import time
 
 import requests
 
+from ..paths import ROOT
+
 ZONE = timezone(timedelta(hours=8))
-CACHE = Path(__file__).resolve().parent / 'data' / 'feeds'
+CACHE = ROOT / 'data' / 'feeds'
 INDEXES = {'000985': '中证全指', '000300': '沪深 300', '000001': '上证指数', '399001':'深证成指', '399006':'创业板指', '000905':'中证 500', '000852':'中证 1000'}
 LOCKS = [Lock() for _ in range(32)]
 LAST_FAILURE = {}

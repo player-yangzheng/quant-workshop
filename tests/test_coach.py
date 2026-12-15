@@ -6,8 +6,8 @@ import httpx
 from starlette.applications import Starlette
 from starlette.routing import Route
 
-import coach
-import design
+from workshop.assistant import coach
+from workshop.assistant import design
 
 
 def sample_plan():
@@ -40,7 +40,7 @@ class Ideas(unittest.TestCase):
 class Admission(unittest.TestCase):
     def test_sliding_window_and_busy(self):
         limit = coach.Quota()
-        with patch('coach.time.monotonic', return_value=0):
+        with patch.object(coach.time, 'monotonic', return_value=0):
             self.assertIsNone(limit.reserve())
             self.assertIsNone(limit.reserve())
             self.assertIn('两个', limit.reserve())
@@ -49,7 +49,7 @@ class Admission(unittest.TestCase):
                 self.assertIsNone(limit.reserve())
                 limit.active -= 1
             self.assertIn('10 次', limit.reserve())
-        with patch('coach.time.monotonic', return_value=60):
+        with patch.object(coach.time, 'monotonic', return_value=60):
             self.assertIsNone(limit.reserve())
 
     def test_conversation_and_image(self):

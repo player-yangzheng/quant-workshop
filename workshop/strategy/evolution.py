@@ -5,9 +5,9 @@ import secrets
 
 from starlette.concurrency import run_in_threadpool
 from starlette.responses import JSONResponse
-import coach
-import trend
-import briefs
+from .. import briefs
+from ..assistant import coach
+from . import trend
 
 SESSIONS = OrderedDict()
 TERMS = {'dry':'成交量低于前五日均量的 80%', 'pressure':'放量下跌',

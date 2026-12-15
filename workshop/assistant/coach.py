@@ -4,14 +4,14 @@ import base64
 from collections import deque
 import json
 import os
-from pathlib import Path
 import time
 
 import httpx
 from starlette.responses import JSONResponse, StreamingResponse
-from design import design_payload, normalize
+from .design import design_payload, normalize
+from ..paths import ROOT
 
-KEY_FILE = Path(__file__).with_name('sk.txt')
+KEY_FILE = ROOT / 'sk.txt'
 ENDPOINT = 'https://api.deepseek.com/chat/completions'
 MAX_BODY = 3_000_000
 PROMPT = """你是量化工坊里的中文学习助手，面向初学者。只讲知识、历史模拟的计算与页面操作。

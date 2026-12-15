@@ -2,7 +2,7 @@ import unittest
 from unittest.mock import patch
 
 import httpx
-import server
+from workshop import server
 
 
 class IndexCandles(unittest.IsolatedAsyncioTestCase):

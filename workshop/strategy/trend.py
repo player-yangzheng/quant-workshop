@@ -8,8 +8,8 @@ import requests
 import json
 import math
 
-import feeds
-import briefs
+from .. import briefs
+from ..market import feeds
 
 DEFAULT = (10, 5, 10)
 GRID = [DEFAULT] + [(pull, cap, stop) for pull in (5, 10) for cap in (3, 5, 8)

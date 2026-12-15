@@ -11,10 +11,10 @@ import requests
 from starlette.concurrency import run_in_threadpool
 from starlette.responses import JSONResponse
 
-import briefs
-import feeds
-import trend
-import rotation as history
+from .. import briefs
+from ..market import feeds
+from . import trend
+from . import rotation as history
 
 CACHE = {}
 LOCK = Lock()

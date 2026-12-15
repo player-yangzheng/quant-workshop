@@ -5,9 +5,9 @@ from unittest.mock import patch
 
 import httpx
 
-import briefs
-import server
-import trend
+from workshop import briefs
+from workshop import server
+from workshop.strategy import trend
 
 
 def prices(n=650):

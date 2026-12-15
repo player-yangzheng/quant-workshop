@@ -2,9 +2,9 @@ from unittest import TestCase, IsolatedAsyncioTestCase
 from unittest.mock import patch
 
 import httpx
-import evolution as ev
-import server
-import trend
+from workshop.strategy import evolution as ev
+from workshop import server
+from workshop.strategy import trend
 from test_trend import prices
 
 

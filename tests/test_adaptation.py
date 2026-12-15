@@ -1,9 +1,9 @@
 from unittest import TestCase, IsolatedAsyncioTestCase
 from unittest.mock import patch
 import httpx
-import portfolio as p
-import regime
-import server
+from workshop.strategy import portfolio as p
+from workshop.strategy import regime
+from workshop import server
 from test_portfolio import sample, replay
 
 

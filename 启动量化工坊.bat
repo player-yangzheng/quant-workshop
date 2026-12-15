@@ -20,7 +20,7 @@ if not exist "dist\index.html" (
 )
 set "OPEN=--open"
 if /I "%~1"=="--no-browser" set "OPEN="
-"%PY%" -B -X utf8 server.py %OPEN%
+"%PY%" -B -X utf8 -m workshop %OPEN%
 if errorlevel 1 goto failed
 exit /b 0
 :failed

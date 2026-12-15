@@ -1,8 +1,8 @@
 import unittest
 from unittest.mock import patch
 
-import radar
-import rotation
+from workshop.strategy import radar
+from workshop.strategy import rotation
 from test_radar import row
 
 

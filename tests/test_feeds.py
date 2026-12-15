@@ -3,8 +3,8 @@ from tempfile import TemporaryDirectory
 from pathlib import Path
 from unittest.mock import patch
 import requests
-import feeds
-import server
+from workshop.market import feeds
+from workshop import server
 
 
 class Feeds(unittest.TestCase):

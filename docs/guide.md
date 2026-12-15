@@ -103,7 +103,7 @@
 
 ### 开发与验证
 
-工坊应用位于仓库根目录。QuantLab 位于 `apps/QuantLab`，独立看板 Fupan3x1 位于 `apps/Fupan3x1`。各自的许可说明见[项目首页](../README.md#许可)。
+工坊后端位于 `workshop/`，React 前端位于 `src/`，QuantLab 和 Fupan3x1 位于 `apps/`。各模块职责见[项目首页的代码结构](../README.md#代码结构)。
 
 从 [SDD 索引](../specs/README.md) 和 [当前状态](../docs/changelog/CURRENT.md) 开始。修改前端后在根目录构建，修改 Python 后重启服务。以下命令针对当前工作区。
 
@@ -114,5 +114,7 @@ npm test
 .\apps\QuantLab\.venv\Scripts\python.exe -B -m unittest discover -s tests -v
 .\启动量化工坊.bat --no-browser
 ```
+
+已安装依赖并完成前端构建时，也可在仓库根目录运行 `python -m workshop --open`。原 `python server.py --open` 入口仍可使用。手动采集简报可运行 `python -m workshop.briefs`。
 
 市场复盘使用量化工坊本地服务与隔离行情副本。旧 Fupan SQLite 文件是可选的本机历史数据来源，不随仓库发布。

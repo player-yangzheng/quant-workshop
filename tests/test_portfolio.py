@@ -1,10 +1,10 @@
 import unittest
 from unittest.mock import patch
 import httpx
-import portfolio as p
-import portfolio_data as source
-import server
-import feeds
+from workshop.strategy import portfolio as p
+from workshop.strategy import portfolio_data as source
+from workshop import server
+from workshop.market import feeds
 
 
 def sample(size=20):

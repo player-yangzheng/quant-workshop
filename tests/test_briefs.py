@@ -9,9 +9,9 @@ from unittest.mock import patch, AsyncMock
 import httpx
 import requests
 
-import briefs
-import coach
-from server import app
+from workshop import briefs
+from workshop.assistant import coach
+from workshop.server import app
 
 
 def news(text='示例报道', time='2026-12-11 11:59:00', name='新浪财经'):

@@ -2,8 +2,8 @@ from datetime import datetime
 from unittest import TestCase, IsolatedAsyncioTestCase
 from unittest.mock import patch
 import httpx
-import radar
-import server
+from workshop.strategy import radar
+from workshop import server
 
 
 def row(i,sector='行业甲',name='标的'):

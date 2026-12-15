@@ -3,8 +3,8 @@ import math
 from datetime import date
 import numpy as np
 import pandas as pd
-import market_math as indicators
-from factors import calculate, needs
+from ..market import market_math as indicators
+from .factors import calculate, needs
 
 
 def metric(panel, key, days, limit):

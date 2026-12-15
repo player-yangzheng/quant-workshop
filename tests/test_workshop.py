@@ -1,8 +1,8 @@
 import unittest
 import numpy as np
 import pandas as pd
-import factors
-import research
+from workshop.research import factors
+from workshop.research import backtest as research
 
 
 def bars():

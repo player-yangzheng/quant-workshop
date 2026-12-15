@@ -5,13 +5,11 @@ import json
 from starlette.concurrency import run_in_threadpool
 from starlette.responses import JSONResponse
 
-import briefs
-import coach
-import evolution
-import feeds
-import portfolio_data as source
-import trend
-import regime
+from .. import briefs
+from ..assistant import coach
+from ..market import feeds
+from . import evolution, regime, trend
+from . import portfolio_data as source
 
 CAPITAL = 1_000_000
 SLOTS = 4

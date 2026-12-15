@@ -6,9 +6,9 @@ from pathlib import Path
 from unittest.mock import patch
 
 import httpx
-import server
-import market_math
-import market_review
+from workshop import server
+from workshop.market import market_math
+from workshop.market import market_review
 
 
 class ReviewRefresh(unittest.IsolatedAsyncioTestCase):

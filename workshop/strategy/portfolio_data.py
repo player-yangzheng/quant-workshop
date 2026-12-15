@@ -8,9 +8,9 @@ import requests
 import json
 import math
 
-import briefs
-import feeds
-import radar
+from .. import briefs
+from ..market import feeds
+from . import radar
 
 URL = 'https://data.10jqka.com.cn/dataapi/limit_up/limit_up_pool'
 FIELDS = '199112,10,9001,330323,330324,330325,330326,13,6,330327,330328,330329,48,17,15,19,14,3541450'

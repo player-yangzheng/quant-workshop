@@ -1,10 +1,10 @@
 """Separate the historical screen from all observations after its cut-off."""
 from collections import defaultdict
 from concurrent.futures import ThreadPoolExecutor
-import feeds
 
-import briefs
-import trend
+from .. import briefs
+from ..market import feeds
+from . import trend
 
 
 def longest(flags):
