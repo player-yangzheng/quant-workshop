@@ -1,0 +1,189 @@
+.briefDesk {
+  display: grid;
+  gap: 18px;
+  grid-template-columns: minmax(0, 1fr);
+  margin-bottom: 65px;
+}
+.briefDesk .panel {
+  padding: 22px 24px;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.briefDesk h2 {
+  font-size: 18px;
+  scroll-margin-top: 140px;
+  flex-wrap: wrap;
+}
+.briefDesk h2 svg {
+  color: var(--blue);
+  width: 20px;
+  height: 20px;
+}
+.briefDesk p {
+  line-height: 1.8;
+  font-size: 13px;
+  color: var(--sub);
+  margin-top: 8px;
+}
+.briefDesk small,
+.briefLink {
+  color: var(--sub);
+  font-size: 12px;
+}
+.briefDesk .briefCaution {
+  color: #99500a;
+  font-size: 13px;
+}
+.briefDesk .briefTools {
+  background: linear-gradient(110deg, #fff 22%, #eef3ff);
+}
+.briefTools form {
+  margin-top: 16px;
+}
+.briefTools input,
+.briefTools select {
+  padding: 0 10px;
+  height: 39px;
+  max-width: 100%;
+  font-size: 13px;
+}
+.briefTools select {
+  width: 205px;
+}
+.briefTools input {
+  width: 235px;
+}
+.briefTools label {
+  color: var(--sub);
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  min-width: 0;
+  white-space: nowrap;
+}
+.briefColumns {
+  display: grid;
+  grid-template-columns: minmax(0, 1.8fr) minmax(300px, 1fr);
+  gap: 18px;
+  align-items: start;
+}
+.briefColumns aside {
+  display: grid;
+  gap: 18px;
+}
+.briefDesk article {
+  padding: 18px 0;
+  border-top: 1px solid var(--line);
+}
+.briefReading article:first-of-type,
+.briefMaterials .chips {
+  margin-top: 16px;
+}
+.briefDesk article:last-child {
+  padding-bottom: 0;
+}
+.briefDesk article p {
+  font-size: 14px;
+  color: #384565;
+  margin: 8px 0;
+}
+.briefDesk article .plain {
+  color: var(--blue);
+  font-size: 13px;
+}
+.briefDesk article .plain svg {
+  width: 15px;
+}
+.briefNum {
+  font-variant-numeric: tabular-nums;
+  font-weight: 700;
+  color: var(--blue);
+  font-size: 14px;
+}
+.briefDesk h3 {
+  font-size: 16px;
+}
+.briefBar {
+  display: grid;
+  grid-template-columns: 75px 1fr 26px;
+  width: 100%;
+  padding: 0;
+  border: 0;
+  text-align: left;
+  height: 33px;
+}
+.briefBar:first-of-type {
+  margin-top: 12px;
+}
+.briefBar span,
+.briefBar i {
+  height: 7px;
+  border-radius: 5px;
+  display: block;
+  background: #edf1fc;
+}
+.briefBar i {
+  background: linear-gradient(90deg, #435de1, #829bfa);
+}
+.briefBar strong {
+  text-align: right;
+}
+.briefSource {
+  margin-top: 15px;
+  font-size: 13px;
+}
+.briefDesk .briefMaterials .chips {
+  margin-bottom: 14px;
+  flex-wrap: wrap;
+}
+.briefDesk .briefEmpty {
+  display: grid;
+  justify-items: center;
+  text-align: center;
+  gap: 10px;
+  padding: 48px 15px;
+}
+.briefEmpty > svg.lucide {
+  width: 32px;
+  height: 32px;
+  color: var(--blue);
+}
+@media (max-width: 850px) {
+  .briefColumns {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .briefDesk .panel {
+    padding: 16px;
+  }
+  .briefDesk h2 {
+    font-size: 16px;
+  }
+  .briefTools form {
+    gap: 8px;
+  }
+  .briefTools label,
+  .briefTools select {
+    width: 100%;
+  }
+  .briefTools input {
+    flex: 1;
+  }
+}
+
+.briefDesk .briefPrefs {
+  margin-top: 12px;
+  gap: 14px;
+}
+.briefPrefs input[type='checkbox'] {
+  width: 16px;
+  height: 16px;
+  accent-color: var(--blue);
+}
+.briefPrefs label {
+  cursor: pointer;
+}
+.briefDesk .briefSearch {
+  width: min(100%, 400px);
+  padding: 10px 12px;
+  margin-bottom: 12px;
+}

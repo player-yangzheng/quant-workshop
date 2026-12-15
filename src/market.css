@@ -1,0 +1,215 @@
+.wrapLine,
+.leaders,
+.chips {
+  flex-wrap: wrap;
+}
+.overviewGrid,
+.stockLayout,
+.newsLayout {
+  display: grid;
+  gap: 18px;
+  align-items: start;
+  grid-template-columns: minmax(0, 1fr) 290px;
+}
+.overviewGrid {
+  grid-template-columns: minmax(0, 2.3fr) minmax(274px, 1fr);
+  margin: 18px 0;
+  align-items: stretch;
+}
+.overviewGrid h3,
+.stockSide h3 {
+  margin: 0 0 14px;
+}
+.overviewGrid h3 small {
+  margin-left: 6px;
+}
+.balance,
+.historyBar {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin: 13px 0;
+  font-size: 13px;
+}
+.balance i,
+.historyBar i {
+  flex: 1;
+  background: #e9edfc;
+  height: 8px;
+  border-radius: 8px;
+  overflow: hidden;
+}
+.balance i {
+  background: #07957e;
+}
+.balance i b,
+.historyBar i b {
+  display: block;
+  height: 100%;
+  background: #657cff;
+}
+.balance i b {
+  background: #dc475d;
+}
+.leaders {
+  margin: 9px 0 22px;
+}
+.stockLayout > div,
+.newsLayout > * {
+  min-width: 0;
+}
+.stockSide {
+  background: #f5f7fd;
+  padding: 20px;
+  border-radius: 14px;
+}
+.stockSide h2 {
+  margin: 7px 0 0;
+}
+.stockSide p {
+  margin: 7px 0 15px;
+}
+.period {
+  margin-bottom: 14px;
+}
+.marketChart .row {
+  margin-bottom: 10px;
+}
+.marketChart label {
+  font-size: 13px;
+  white-space: nowrap;
+}
+.marketChart select {
+  height: 34px;
+  padding: 0 10px;
+}
+.readout {
+  padding: 11px 13px;
+  display: flex;
+  gap: 6px 16px;
+  flex-wrap: wrap;
+  color: #354461;
+  line-height: 1.55;
+  background: #f6f8fd;
+  border-radius: 10px;
+  font-variant-numeric: tabular-nums;
+  font-size: 13px;
+  margin: 12px 0;
+}
+.maLine {
+  flex-basis: 100%;
+  display: flex;
+  gap: 3px 14px;
+  flex-wrap: wrap;
+}
+.chartCanvas {
+  width: 100%;
+  min-width: 0;
+  min-height: 360px;
+}
+.marketChart .sub,
+.marketChart details,
+.flash details {
+  margin-top: 12px;
+  font-size: 13px;
+}
+summary {
+  cursor: pointer;
+  font-weight: 600;
+  color: #4156b0;
+}
+details p {
+  margin: 9px 0;
+}
+.marketChart .row.chips,
+.newsLayout .chips {
+  margin-bottom: 0;
+}
+.flash {
+  padding: 21px 0;
+  border-bottom: 1px solid var(--line);
+}
+.flash time {
+  color: var(--blue);
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+}
+.flash p {
+  color: #2a3954;
+  line-height: 1.85;
+  font-size: 15px;
+  margin: 10px 0;
+  overflow-wrap: anywhere;
+}
+.flash .chips button {
+  height: 26px;
+  font-size: 12px;
+}
+.flash .chips b {
+  font-size: 12px;
+  color: #a76409;
+}
+.flash details p {
+  font-size: 13px;
+}
+.newsLayout aside {
+  position: sticky;
+  top: 16px;
+}
+.manualNews {
+  width: min(1000px, 96vw);
+}
+@media (max-width: 1080px) {
+  .stockLayout {
+    grid-template-columns: minmax(0, 1fr) 234px;
+  }
+  .overviewGrid {
+    gap: 10px;
+  }
+  .overviewGrid .panel {
+    padding: 15px;
+  }
+}
+@media (max-width: 900px) {
+  .stockLayout,
+  .newsLayout {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .overviewGrid {
+    grid-template-columns: 1fr 1fr;
+  }
+  .overviewGrid .panel:first-child {
+    grid-column: 1/-1;
+  }
+  .newsLayout aside {
+    position: static;
+  }
+}
+@media (max-width: 600px) {
+  .overviewGrid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .readout {
+    font-size: 12px;
+    gap: 4px 9px;
+  }
+  .stockLayout {
+    gap: 12px;
+  }
+  .period,
+  .leaders,
+  .marketChart .chips {
+    gap: 5px;
+  }
+  .marketChart .chips button {
+    padding: 0 7px;
+    font-size: 12px;
+  }
+  .newsLayout .compact {
+    max-width: none;
+    width: 100%;
+  }
+  .newsLayout .flash p {
+    font-size: 14px;
+  }
+}

@@ -1,0 +1,199 @@
+.pfPage {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 16px;
+  padding-bottom: 80px;
+  font-variant-numeric: tabular-nums;
+}
+.pfPage .heading {
+  margin-bottom: 0;
+}
+.pfPage .panel {
+  min-width: 0;
+  padding: 22px;
+}
+.pfPage h2 {
+  font-size: 18px;
+}
+.pfPage h3 {
+  font-size: 15px;
+  margin: 18px 0 8px;
+}
+.pfPage h2 svg {
+  color: var(--blue);
+}
+.pfPage p,
+.pfPage small,
+.pfPage label {
+  font-size: 13px;
+  line-height: 1.75;
+  color: #52627c;
+}
+.pfPage p {
+  margin: 9px 0;
+}
+.pfPage summary {
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 600;
+  color: #3953a9;
+  padding: 10px 0;
+}
+.pfPage .pfWarn {
+  color: #99600e;
+}
+.pfPage input[type='checkbox'] {
+  width: 16px;
+  height: 16px;
+  accent-color: var(--blue);
+}
+.pfPage input[type='range'],
+.pfPage progress {
+  width: 100%;
+  padding: 0;
+  accent-color: var(--blue);
+}
+.pfLedger select {
+  width: auto;
+}
+.pfTable {
+  max-height: 410px;
+  overflow: auto;
+  font-size: 13px;
+  line-height: 1.6;
+}
+.pfTable table {
+  border-collapse: collapse;
+  width: 100%;
+  white-space: nowrap;
+}
+.pfTable td,
+.pfTable th {
+  text-align: left;
+  border-bottom: 1px solid #e5eaf4;
+  padding: 9px 12px;
+}
+.pfTable th {
+  position: sticky;
+  top: 0;
+  background: #f5f7fc;
+  color: #53617b;
+  font-weight: 500;
+}
+.pfTable .pfRule {
+  white-space: normal;
+  min-width: 240px;
+}
+.pfTable button.plain {
+  font-weight: 600;
+  color: #344eb5;
+}
+.pfTable .pfSelected {
+  background: #eef3ff;
+}
+.pfStrip {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+}
+.pfStrip > div,
+.pfVersion,
+.pfHolds span {
+  background: #f4f7fe;
+  border-radius: 12px;
+  padding: 14px;
+}
+.pfStrip b {
+  font-size: 21px;
+  display: block;
+  margin-top: 5px;
+}
+.pfCurve {
+  height: 394px;
+}
+.pfVersion {
+  margin: 10px 0;
+}
+.pfVersion b {
+  font-size: 14px;
+  color: #3654ad;
+}
+.pfVersion p {
+  margin-bottom: 0;
+}
+.pfHolds {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  font-size: 13px;
+}
+.pfHolds span {
+  padding: 8px 12px;
+}
+@media (max-width: 720px) {
+  .pfStrip {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .pfPage .panel {
+    padding: 14px;
+  }
+  .pfStrip b {
+    font-size: 16px;
+  }
+  .pfPage .heading {
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+  .pfTable th,
+  .pfTable td {
+    padding: 7px;
+  }
+}
+
+.pfCompare {
+  margin: 12px 0;
+  padding: 10px 14px;
+  border-left: 3px solid #4770ea;
+  background: #f5f8ff;
+  font-size: 13px;
+  color: #3c5278;
+  line-height: 1.7;
+}
+
+.pfFlags {
+  display: grid;
+  gap: 10px;
+  grid-template-columns: repeat(auto-fit, minmax(min(156px, 100%), 1fr));
+}
+.pfFlags article {
+  display: grid;
+  gap: 6px;
+  padding: 14px;
+  background: #f5f7fc;
+  border-radius: 12px;
+  color: #445675;
+  font-size: 13px;
+}
+.pfFlags progress {
+  height: 8px;
+  accent-color: #566acd;
+}
+.pfFlags b {
+  font-size: 14px;
+  color: #192f51;
+}
+.pfWeather {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 14px;
+  padding: 12px 16px;
+  border-radius: 10px;
+  margin-bottom: 12px;
+  background: #eef4ff;
+  color: #374d7f;
+  font-size: 13px;
+}
+.pfWeather b {
+  color: #3048bd;
+}

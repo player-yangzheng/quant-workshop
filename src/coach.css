@@ -1,0 +1,367 @@
+.coachLauncher,
+.coach {
+  position: fixed;
+  z-index: 100;
+  background: white;
+  color: var(--text);
+  font-size: 14px;
+  text-align: left;
+  box-shadow: 0 10px 42px #21376021;
+}
+.coachLauncher {
+  bottom: 22px;
+  right: 22px;
+  border-radius: 24px;
+  height: 44px;
+  background: var(--blue);
+  border: none;
+  color: white;
+  padding: 0 18px;
+  font-weight: 600;
+}
+.coachLauncher:not(:disabled):hover {
+  background: #3047d2;
+  color: white;
+}
+.coachLauncher svg,
+.coach svg {
+  width: 18px;
+  height: 18px;
+  flex-shrink: 0;
+}
+.coach {
+  top: 0;
+  bottom: 0;
+  right: 0;
+  width: min(400px, 100vw);
+  border-left: 1px solid var(--line);
+  display: flex;
+  flex-direction: column;
+  line-height: 1.6;
+  overflow-wrap: anywhere;
+}
+.coachHead,
+.coachFoot,
+.coachIntro {
+  padding: 16px 19px;
+}
+.coachHead,
+.coachAnswer > div:first-child,
+.contextLine,
+.composer > div,
+.quoteText,
+.contextLine label {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+.coachHead {
+  border-bottom: 1px solid var(--line);
+  padding-block: 14px;
+}
+.coachHead > svg,
+.coachAnswer > div:first-child svg,
+.coach .contextLine button {
+  color: var(--blue);
+}
+.coachHead strong {
+  font-size: 16px;
+}
+.coachHead small {
+  margin-right: auto;
+}
+.coach button.icon:hover {
+  background: #f0f3ff;
+}
+.coachThread {
+  flex: 1;
+  min-height: 0;
+  overflow: auto;
+  overscroll-behavior: contain;
+  padding: 20px;
+}
+.coachIntro {
+  margin-top: clamp(0px, 12vh, 130px);
+  padding: 0;
+}
+.coachIntro > span {
+  display: grid;
+  place-items: center;
+  background: var(--pale);
+  border-radius: 14px;
+  width: 48px;
+  height: 48px;
+  color: var(--blue);
+}
+.coachIntro > span svg {
+  height: 25px;
+  width: 25px;
+}
+.coachIntro h2 {
+  margin: 16px 0 6px;
+  font-size: 21px;
+}
+.coachIntro p {
+  margin: 0 0 20px;
+  font-size: 14px;
+}
+.coachIntro button {
+  width: 100%;
+  white-space: normal;
+  min-height: 44px;
+  height: auto;
+  padding: 10px 12px;
+  justify-content: space-between;
+  margin-bottom: 9px;
+  text-align: left;
+}
+.coachIntro button svg {
+  color: #8593ab;
+}
+.myQuestion {
+  margin-left: auto;
+  width: fit-content;
+  max-width: 92%;
+  background: #eff3ff;
+  padding: 10px 14px;
+  border-radius: 14px 14px 4px 14px;
+  white-space: pre-wrap;
+}
+.myQuestion small {
+  display: block;
+  font-size: 12px;
+  margin-bottom: 3px;
+}
+.myQuestion img {
+  display: block;
+  max-width: 100%;
+  max-height: 150px;
+  margin-bottom: 6px;
+}
+.myQuestion blockquote {
+  margin: 5px 0;
+  padding-left: 8px;
+  border-left: 2px solid #a5b3ec;
+  color: #62718b;
+  font-size: 13px;
+}
+.coachAnswer {
+  margin: 18px 0 26px;
+}
+.coachAnswer > div:first-child {
+  font-weight: 600;
+  font-size: 13px;
+}
+.answerText {
+  white-space: pre-wrap;
+  line-height: 1.85;
+  margin: 8px 0;
+}
+.coachAnswer button.plain {
+  color: var(--sub);
+  font-size: 12px;
+}
+.coachAnswer button svg {
+  width: 14px;
+}
+.coachFoot {
+  border-top: 1px solid var(--line);
+  max-height: 64dvh;
+  overflow: auto;
+  padding-bottom: max(14px, env(safe-area-inset-bottom));
+  overscroll-behavior: contain;
+}
+.coachFoot > small {
+  font-size: 11.5px;
+  display: block;
+  margin-top: 8px;
+}
+.coachFoot [role='alert'] {
+  color: #a93628;
+  font-size: 13px;
+  margin: 0 0 8px;
+}
+.contextLine,
+.quoteText {
+  font-size: 13px;
+  margin-bottom: 10px;
+  justify-content: space-between;
+}
+.contextLine label {
+  gap: 5px;
+  cursor: pointer;
+}
+.contextLine input {
+  width: 15px;
+  height: 15px;
+  accent-color: var(--blue);
+  margin: 0;
+}
+.contextLine button[aria-expanded='true'] svg {
+  transform: rotate(90deg);
+}
+.chatPreview,
+.quoteText {
+  background: #f5f7fc;
+  border-radius: 8px;
+  color: #52607a;
+  font-size: 12px;
+  padding: 8px 10px;
+  max-height: 124px;
+  overflow: auto;
+  white-space: pre-wrap;
+  margin-bottom: 8px;
+}
+.quoteText {
+  padding: 2px 6px;
+}
+.quoteText span {
+  flex: 1;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.imagePreview {
+  position: relative;
+  width: fit-content;
+  margin-bottom: 8px;
+}
+.imagePreview img {
+  display: block;
+  max-width: 100%;
+  max-height: 128px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+}
+.imagePreview .icon {
+  position: absolute;
+  right: 3px;
+  top: 3px;
+  border-radius: 50%;
+  height: 24px;
+  width: 24px;
+  background: white;
+  border: 1px solid var(--line);
+}
+.composer {
+  border: 1px solid #c8d2e6;
+  border-radius: 15px;
+  padding: 12px;
+  box-shadow: 0 2px 8px #1532760a;
+}
+.composer:focus-within {
+  border-color: #8498fc;
+  box-shadow: 0 0 0 3px #405bf50c;
+}
+.coach .composer textarea {
+  display: block;
+  padding: 0;
+  border: 0;
+  width: 100%;
+  height: 66px;
+  min-height: 0;
+  resize: none;
+  outline: 0;
+  box-shadow: none;
+  margin: 0;
+  font-size: 14px;
+  line-height: 1.6;
+}
+.composer > div {
+  gap: 15px;
+}
+.composer .plain {
+  color: #576782;
+}
+.composer .sendChat {
+  padding: 0;
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  background: var(--blue);
+  color: white;
+  border: 0;
+  margin-left: auto;
+}
+.composer .sendChat:hover:not(:disabled) {
+  background: #3047d2;
+  color: white;
+}
+@media (min-width: 1080px) {
+  body:has(.coach) {
+    --rail: clamp(340px, 28vw, 400px);
+  }
+  .coach {
+    width: var(--rail);
+  }
+  body:has(.coach) #root {
+    padding-right: var(--rail);
+  }
+  body:has(.coach) dialog[open] {
+    margin-left: max(10px, calc((100vw - 680px - var(--rail)) / 2));
+  }
+  body:has(.coach) .manualNews[open] {
+    margin-left: 12px;
+    max-width: calc(100vw - 28px - var(--rail));
+  }
+  body:has(.coach) .wrap {
+    width: min(1240px, 95%);
+  }
+  body:has(.coach) .grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+  body:has(.coach) .top .status {
+    display: none;
+  }
+}
+@media (min-width: 1080px) and (max-width: 1379px) {
+  body:has(.coach) nav {
+    gap: 16px;
+  }
+  body:has(.coach) .top {
+    gap: 12px;
+  }
+  body:has(.coach) .filters {
+    flex-wrap: wrap;
+  }
+  body:has(.coach) .filters button {
+    padding-inline: 9px;
+  }
+  body:has(.coach) .grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  body:has(.coach) .art {
+    right: -130px;
+  }
+  body:has(.coach) .metrics.six {
+    grid-template-columns: repeat(3, 1fr);
+  }
+  body:has(.coach) .stockLayout,
+  body:has(.coach) .board {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  body:has(.coach) .params input {
+    font-size: 12px;
+  }
+  body:has(.coach) .newsLayout {
+    grid-template-columns: minmax(0, 1fr) 230px;
+  }
+}
+@media (max-width: 600px) {
+  .coachLauncher {
+    bottom: 14px;
+    right: 12px;
+    height: 39px;
+    padding: 0 13px;
+  }
+  .coachIntro {
+    margin-top: 15px;
+  }
+  .coachHead,
+  .coachFoot {
+    padding: 12px 15px;
+  }
+  .coach {
+    width: 100%;
+  }
+}

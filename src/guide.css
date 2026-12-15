@@ -1,0 +1,121 @@
+.guide .question {
+  font-size: 18px;
+  color: var(--accent);
+  margin: 16px 0 6px;
+}
+.guide p {
+  font-size: 15px;
+  color: #344561;
+  line-height: 1.84;
+  margin: 7px 0 11px;
+}
+.worked {
+  padding: 15px 18px;
+  border-radius: 12px;
+  background: var(--tint);
+  margin: 14px 0;
+}
+.worked > b {
+  color: var(--accent);
+}
+.worked small,
+.exampleChart small {
+  font-size: 12px;
+}
+.words details {
+  padding: 7px 0;
+  border-bottom: 1px solid #edf0f6;
+}
+.words summary {
+  font-size: 14px;
+  color: var(--accent);
+}
+.lessonPlot h3 {
+  font-size: 18px;
+}
+.exampleChart {
+  border: 1px solid var(--line);
+  padding: 16px;
+  border-radius: 13px;
+}
+.lessonAxes {
+  position: relative;
+  margin: 15px 8px 39px 59px;
+  height: 140px;
+}
+.lessonAxes > small {
+  position: absolute;
+  right: calc(100% + 8px);
+  transform: translateY(-50%);
+  white-space: nowrap;
+}
+.lessonAxes svg {
+  display: block;
+  width: 100%;
+  height: 100%;
+  cursor: crosshair;
+  color: var(--accent);
+  touch-action: pan-y;
+  overflow: visible;
+}
+.lessonAxes .row {
+  margin-top: 6px;
+  white-space: nowrap;
+}
+.dayControl {
+  padding-top: 12px;
+  border-top: 1px solid #e6ebf4;
+  color: var(--accent);
+}
+.dayControl button {
+  padding: 0 8px;
+  height: 32px;
+}
+.exampleChart p,
+.words p {
+  font-size: 14px;
+}
+.formulaFold {
+  margin: 20px 0;
+}
+.formulaFold code {
+  margin: 12px 0;
+}
+.formulaFold a {
+  display: inline-block;
+  margin-top: 16px;
+}
+.inside:has(.guide) {
+  padding-top: 22px;
+}
+.inside:has(.guide) > .close {
+  position: sticky;
+  float: right;
+  top: 5px;
+  background: white;
+  box-shadow: 0 2px 12px #20345b1a;
+  z-index: 2;
+}
+@media (max-width: 550px) {
+  .exampleChart {
+    padding: 12px;
+  }
+  .guide p {
+    font-size: 14px;
+  }
+  .worked {
+    padding: 12px;
+  }
+  .lessonAxes {
+    margin-left: 46px;
+  }
+  .lessonAxes small {
+    font-size: 10px;
+  }
+  .guide .question {
+    font-size: 16px;
+  }
+  .exampleChart .row small {
+    font-size: 11px;
+  }
+}

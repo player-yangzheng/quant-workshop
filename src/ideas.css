@@ -1,0 +1,252 @@
+.ideaLayout {
+  display: grid;
+  grid-template-columns: minmax(330px, 0.86fr) minmax(0, 1.65fr);
+  gap: 20px;
+  align-items: start;
+  scroll-margin-top: 18px;
+}
+.ideaLayout .panel {
+  padding: 25px;
+  overflow-wrap: anywhere;
+}
+.ideaLayout svg,
+.ideaSwitch svg {
+  width: 17px;
+  height: 17px;
+  flex-shrink: 0;
+}
+.ideaSwitch {
+  flex-shrink: 0;
+}
+.ideaLayout h2 {
+  font-size: 20px;
+  line-height: 1.5;
+  margin: 16px 0;
+  display: block;
+}
+.ideaLayout h3,
+.clarify b,
+.ideaEditor h2,
+.ideaEditor p[role='status'] {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+.ideaLayout h3 {
+  margin: 24px 0 10px;
+  font-size: 16px;
+}
+.ideaLayout .plain,
+.ideaLabel,
+.ideaEditor svg,
+.clarify b,
+.needs svg {
+  color: #3955d4;
+}
+.ideaLayout .primary svg {
+  color: white;
+}
+.ideaEditor {
+  position: sticky;
+  top: 18px;
+  max-height: calc(100dvh - 36px);
+  overflow: auto;
+}
+.ideaEditor h2 {
+  margin: 0;
+  display: flex;
+}
+.ideaEditor > p {
+  margin: 14px 0;
+}
+.ideaEditor textarea {
+  display: block;
+  height: 178px;
+  background: #fafbff;
+  padding: 14px;
+  line-height: 1.85;
+  margin: 18px 0 12px;
+}
+.ideaEditor .versionLine {
+  margin-top: 14px;
+  gap: 6px;
+}
+.versionLine select {
+  flex: 1;
+  font-size: 13px;
+  height: 34px;
+}
+.ideaPolicy {
+  display: block;
+  font-size: 12px;
+  line-height: 1.8;
+  border-top: 1px solid var(--line);
+  margin-top: 19px;
+  padding-top: 14px;
+}
+.ideaEditor .ideaSource {
+  max-height: 130px;
+  overflow: auto;
+}
+.clarify,
+.exampleWords {
+  border-radius: 12px;
+  padding: 14px 17px;
+  background: #f0f4ff;
+  line-height: 1.85;
+  color: #324575;
+}
+.clarify p {
+  color: #44567d;
+  margin-top: 7px;
+}
+.ideaLabel {
+  font-size: 13px;
+}
+.exampleStep {
+  display: grid;
+  grid-template-columns: 65px 1fr;
+  gap: 12px;
+  align-items: start;
+  padding: 18px 0 14px;
+  border-bottom: 1px solid var(--line);
+  line-height: 1.8;
+}
+.exampleStep:last-child {
+  border: 0;
+  padding-bottom: 0;
+}
+.exampleStep span,
+.factorTitle span {
+  border-radius: 8px;
+  text-align: center;
+  color: #3656cd;
+  background: #eff3ff;
+  font-size: 12px;
+  font-weight: 600;
+  padding: 3px 9px;
+}
+.exampleStep:last-child span {
+  color: #037264;
+  background: #def6ef;
+}
+.exampleStep strong {
+  margin-right: 14px;
+  font-size: 15px;
+}
+.exampleStep b {
+  color: #53668b;
+  font-weight: 500;
+  font-size: 13px;
+  display: inline-block;
+}
+.exampleStep p {
+  margin-top: 4px;
+}
+.ideaFactors {
+  display: grid;
+  gap: 12px;
+}
+.ideaFactors article {
+  background: #f7f9ff;
+  padding: 17px 19px;
+  border-radius: 12px;
+}
+.factorTitle {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px 10px;
+  align-items: center;
+  font-size: 15px;
+  line-height: 1.6;
+}
+.factorTitle strong,
+.factorTitle svg {
+  color: #344fcb;
+}
+.ideaFactors p {
+  margin: 7px 0;
+}
+.ideaLayout dl {
+  display: grid;
+  grid-template-columns: 8em minmax(0, 1fr);
+  gap: 9px 13px;
+  line-height: 1.75;
+  margin: 10px 0 0;
+}
+.ideaFactors dl {
+  grid-template-columns: 5em minmax(0, 1fr);
+  font-size: 13px;
+}
+.ideaLayout dt,
+.needs b {
+  font-weight: 600;
+  color: #536584;
+}
+.ideaLayout dd {
+  margin: 0;
+}
+.needs p {
+  margin: 6px 0;
+}
+.needs b {
+  display: inline-block;
+  min-width: 8em;
+  margin-right: 13px;
+}
+.ideaWarning {
+  margin-top: 17px;
+  padding: 10px 15px;
+  background: #fffaee;
+  color: #865517;
+  border-radius: 10px;
+  font-size: 13px;
+}
+.ideaEditor p[role='status'] svg {
+  animation: ideaSpin 1.2s linear infinite;
+}
+@keyframes ideaSpin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+.heading:has(.ideaSwitch) {
+  flex-wrap: wrap;
+}
+@media (max-width: 930px) {
+  .ideaLayout {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .ideaEditor {
+    position: static;
+    max-height: none;
+  }
+  .ideaEditor textarea {
+    height: 115px;
+  }
+}
+@media (max-width: 640px) {
+  .ideaLayout .panel {
+    padding: 17px;
+  }
+  .ideaLayout h2 {
+    font-size: 17px;
+  }
+  .ideaLayout dl {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 4px;
+  }
+  .ideaLayout dt {
+    margin-top: 6px;
+  }
+  .exampleStep {
+    gap: 7px;
+    grid-template-columns: 54px 1fr;
+  }
+  .exampleStep span {
+    padding: 3px;
+  }
+  .ideaFactors article {
+    padding: 14px;
+  }
+}

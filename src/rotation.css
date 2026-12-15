@@ -1,0 +1,344 @@
+.rotBoard,
+.rotBreak {
+  display: grid;
+  min-width: 0;
+  grid-template-columns: minmax(0, 1.85fr) minmax(335px, 1fr);
+  overflow: hidden;
+}
+.rotChart,
+.rotRank,
+.rotBreak > div,
+.rotMethod,
+.rotFormer {
+  min-width: 0;
+  padding: 20px;
+}
+.rotPlot {
+  position: relative;
+  overflow: hidden;
+  border-radius: 12px;
+  margin-top: 12px;
+}
+.rotPlot svg {
+  width: 100%;
+  display: block;
+}
+.rotPlot text:not(.rotQuad):not(.rotLabel) {
+  fill: #667695;
+  font-size: 10px;
+  font-variant-numeric: tabular-nums;
+}
+.rotPlot .rotQuad,
+.rotPlot .rotLabel {
+  font-size: 12px;
+  font-weight: 650;
+}
+.rotPlot .rotQuad {
+  opacity: 0.85;
+}
+.rotPlot .rotPoint,
+.rotPlot circle {
+  cursor: pointer;
+}
+.rotWaiting {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  color: #435775;
+  background: #fff9;
+}
+.rotCaption {
+  font-size: 12px;
+  color: #586984;
+  padding: 6px 0;
+}
+.rotTransport {
+  display: grid;
+  grid-template-columns: auto auto minmax(36px, 1fr) auto auto;
+  align-items: center;
+  gap: 6px;
+  margin-top: 6px;
+}
+.radarPage select.rotLimit {
+  width: auto;
+  min-width: 148px;
+}
+.rotTransport button,
+.radarPage .rotLimit {
+  height: 36px;
+  font-size: 13px;
+}
+.rotTransport input {
+  width: 100%;
+  accent-color: var(--blue);
+  padding: 0;
+  height: 26px;
+  cursor: pointer;
+}
+.rotRank {
+  border-left: 1px solid var(--line);
+}
+.rotFilter {
+  display: grid;
+  grid-template-columns: 1fr 112px;
+  gap: 8px;
+  margin: 16px 0 9px;
+}
+.rotFilter label {
+  display: flex;
+  align-items: center;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding-left: 9px;
+  color: var(--sub);
+  min-width: 0;
+}
+.rotFilter input,
+.rotFilter select {
+  height: 35px;
+  min-width: 0;
+  font-size: 13px;
+  padding: 0 8px;
+}
+.rotFilter input {
+  border: 0;
+  width: 100%;
+}
+.rotFilter svg.lucide {
+  width: 16px;
+}
+.rotRows {
+  overflow: auto;
+  max-height: 425px;
+  scrollbar-width: thin;
+}
+.rotRow,
+.rotColumns,
+.radarPage .rotPick {
+  display: grid;
+  grid-template-columns: 32px minmax(84px, 1fr) 42px 46px 35px;
+  gap: 3px;
+  align-items: center;
+  text-align: center;
+  font-variant-numeric: tabular-nums;
+}
+.rotRow {
+  border-radius: 8px;
+}
+.rotRow.chosen {
+  background: #edf2ff;
+  color: #2742c0;
+}
+.rotColumns {
+  font-size: 12px;
+  color: var(--sub);
+  background: #f5f7fc;
+  padding: 8px 0;
+  border-radius: 8px;
+}
+.rotColumns span:nth-child(2),
+.rotPick b {
+  text-align: left;
+}
+.radarPage .rotPick {
+  grid-column: 1/5;
+  grid-template-columns: 32px minmax(84px, 1fr) 42px 46px;
+  border: 0;
+  background: transparent;
+  padding: 0;
+  height: 42px;
+  white-space: normal;
+}
+.rotPick b {
+  font-size: 13px;
+}
+.rotPick b i {
+  display: inline-block;
+  width: 6px;
+  height: 6px;
+  background: var(--blue);
+  margin-left: 5px;
+  border-radius: 50%;
+  vertical-align: middle;
+}
+.rotRow .icon svg {
+  width: 15px;
+  color: #91a0bc;
+}
+.rotRow .icon[aria-pressed='true'] svg {
+  color: var(--blue);
+  fill: #b3c3ff;
+}
+.rotUp,
+.rotDown {
+  font-weight: 650;
+}
+.radarPage .rotUp {
+  color: #c84251;
+}
+.radarPage .rotDown {
+  color: #00856d;
+}
+.rotBreak {
+  grid-template-columns: 1.1fr 1fr 1fr;
+}
+.rotBreak > div + div {
+  border-left: 1px solid var(--line);
+}
+.rotBreak h2 {
+  flex-wrap: wrap;
+}
+.rotBreak h3 {
+  font-size: 15px;
+}
+.rotBreak summary,
+.rotFormer summary {
+  font-size: 13px;
+  color: #344fc4;
+  margin-top: 8px;
+}
+.rotFormula {
+  display: flex;
+  gap: 6px;
+  justify-content: space-between;
+  margin-top: 9px;
+}
+.rotFormula > div {
+  flex: 1;
+  background: #f3f6fe;
+  border-radius: 8px;
+  padding: 6px;
+  text-align: center;
+}
+.rotFormula small {
+  display: block;
+  font-size: 12px;
+}
+.rotFormula b {
+  font-size: 19px;
+  margin-right: 5px;
+}
+.rotFormula span {
+  font-size: 12px;
+  color: var(--blue);
+}
+.rotLink {
+  display: block;
+  margin-top: 8px;
+  line-height: 1.6;
+  font-size: 13px;
+}
+.rotFormer h2 svg {
+  color: var(--blue);
+}
+.rotScroll {
+  overflow: auto;
+  margin: 12px 0;
+  max-height: 440px;
+}
+.rotScroll table {
+  min-width: 100%;
+  white-space: nowrap;
+  table-layout: auto;
+  font-size: 13px;
+}
+.rotScroll td,
+.rotScroll th {
+  padding: 11px 9px;
+  text-align: left;
+}
+.rotScroll th {
+  position: sticky;
+  top: 0;
+  z-index: 1;
+  background: #f4f7fc;
+}
+.rotScroll button.plain {
+  color: #3651bf;
+  font-weight: 600;
+}
+.rotScroll details summary {
+  margin: 0;
+}
+.rotScroll td p {
+  white-space: normal;
+  min-width: 180px;
+}
+.radarPage p.rotNotice {
+  color: #955519;
+  margin: 0;
+  font-size: 12px;
+  padding-left: 6px;
+}
+.rotMethod summary {
+  font-weight: 600;
+}
+@media (max-width: 1020px) {
+  .rotBreak {
+    grid-template-columns: 1fr 1fr;
+  }
+  .rotBreak > div:last-child {
+    grid-column: 1/-1;
+    border: 0;
+    border-top: 1px solid var(--line);
+  }
+}
+@media (max-width: 870px) {
+  .rotBoard,
+  .rotBreak {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .rotRank,
+  .rotBreak > div + div {
+    border: 0;
+    border-top: 1px solid var(--line);
+  }
+  .rotRows {
+    max-height: 255px;
+  }
+}
+@media (max-width: 520px) {
+  .rotChart,
+  .rotRank,
+  .rotBreak > div,
+  .rotFormer,
+  .rotMethod {
+    padding: 12px;
+  }
+  .rotTransport {
+    gap: 0;
+  }
+  .rotTransport button {
+    padding: 0 8px;
+  }
+  .rotTransport .icon {
+    width: 24px;
+  }
+  .rotCaption {
+    font-size: 11px;
+  }
+  .rotPlot .rotQuad {
+    font-size: 10px;
+  }
+  .radarPage select.rotLimit {
+    width: 100%;
+  }
+  .rotFilter {
+    grid-template-columns: 1fr 105px;
+  }
+  .rotRank .rotPick b {
+    font-size: 12px;
+  }
+  .rotFormer .chips {
+    flex-wrap: wrap;
+  }
+  .rotFormer .chips button {
+    padding: 0 7px;
+  }
+}
+
+#radar-picks,
+.rotBoard {
+  scroll-margin-top: 95px;
+}

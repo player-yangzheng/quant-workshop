@@ -1,0 +1,324 @@
+.radarPage {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 18px;
+  padding-bottom: 72px;
+}
+.radarPage .heading {
+  margin-bottom: 0;
+}
+.radarPage h2 {
+  font-size: 18px;
+}
+.radarPage h2 svg,
+.radarLoad svg {
+  color: var(--blue);
+}
+.radarPage p,
+.radarPage small,
+.radarAudit {
+  color: #576987;
+  font-size: 13px;
+  line-height: 1.75;
+}
+.radarPage p {
+  margin-top: 6px;
+}
+.radarPortfolio,
+.radarRules,
+.radarReview {
+  padding: 20px 24px;
+}
+.radarPortfolio {
+  background: linear-gradient(105deg, #ffffff 22%, #eef4ff);
+}
+.radarPortfolio .chips {
+  gap: 4px;
+}
+.radarPortfolio .chips button {
+  height: 32px;
+  padding: 0 11px;
+}
+.radarList {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin: 16px 0 12px;
+}
+.radarList strong {
+  margin-right: 5px;
+  font-size: 16px;
+}
+.radarList button {
+  font-size: 15px;
+  font-weight: 650;
+}
+.radarList button.ready {
+  color: #b62b43;
+  border-color: #f0c6cc;
+  background: #fff4f4;
+}
+.radarList button.ready small {
+  color: #b62b43;
+}
+.radarLoad {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  padding: 30px 0 12px;
+  color: #54637c;
+}
+.radarPage .radarWarning {
+  color: #925410;
+}
+.radarGrid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+  align-items: start;
+}
+.radarSector {
+  overflow: hidden;
+}
+.radarSectorHead {
+  padding: 18px 20px 14px;
+  background: linear-gradient(165deg, #f5f8ff, #fff);
+  border-bottom: 1px solid var(--line);
+}
+.radarSectorHead h2 {
+  font-size: 20px;
+}
+.radarSectorHead em {
+  font-size: 15px;
+  font-style: normal;
+  color: #455fda;
+}
+.radarSectorHead .row > span {
+  color: #435482;
+  font-size: 13px;
+}
+.radarHeat {
+  display: flex;
+  gap: 8px;
+  margin-top: 12px;
+}
+.radarHeat > div {
+  display: grid;
+  flex: 1;
+  text-align: center;
+  grid-template-columns: auto auto;
+  align-items: center;
+  justify-content: center;
+  gap: 2px 6px;
+}
+.radarHeat span {
+  height: 42px;
+  display: flex;
+  align-items: flex-end;
+  background: #edf2fc;
+  grid-column: 1/-1;
+  border-radius: 5px;
+  overflow: hidden;
+}
+.radarHeat i {
+  display: block;
+  width: 100%;
+  background: #98acf7;
+}
+.radarHeat > div:last-child i {
+  background: #405cf0;
+}
+.radarHeat small {
+  font-size: 11px;
+}
+.radarHeat b {
+  font-size: 12px;
+  font-variant-numeric: tabular-nums;
+}
+.radarFirst {
+  padding: 20px;
+}
+.radarPage .radarName {
+  color: var(--text);
+  font-size: 18px;
+  font-weight: 700;
+  gap: 7px;
+  white-space: normal;
+  text-align: left;
+}
+.radarName small {
+  font-size: 12px;
+  font-weight: 500;
+}
+.radarPage .radarTag {
+  color: #56688a;
+  background: #f0f4fa;
+  padding: 5px 8px;
+  border-radius: 6px;
+  font-size: 12px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+.radarTag.buy {
+  background: #ffedf0;
+  color: #bb314b;
+}
+.radarPrice {
+  margin: 10px 0 5px;
+  font-size: 13px;
+  color: var(--sub);
+}
+.radarPrice b {
+  color: #c73952;
+}
+.radarPage .radarReason {
+  font-size: 14px;
+  color: #253753;
+  line-height: 1.7;
+  min-height: 3.4em;
+}
+.radarStock details {
+  margin-top: 10px;
+  color: #566584;
+  font-size: 13px;
+}
+.radarLink {
+  display: block;
+  line-height: 1.65;
+  margin-top: 5px;
+  font-size: 13px;
+}
+.radarPage summary {
+  cursor: pointer;
+}
+.radarPage .radarOpen {
+  background: #edf2ff;
+  color: #344dd1;
+  border-color: #e0e7ff;
+  width: 100%;
+  margin-top: 16px;
+}
+.radarOthers {
+  padding: 0 20px;
+}
+.radarOthers h3 {
+  font-size: 13px;
+  color: var(--sub);
+  padding-bottom: 10px;
+}
+.radarOthers > details > summary {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-top: 1px solid var(--line);
+  padding: 12px 0;
+  font-weight: 600;
+}
+.radarOthers > details > summary small {
+  font-size: 12px;
+  font-weight: 400;
+}
+.radarOthers > details > summary b {
+  font-size: 12px;
+  font-weight: 500;
+  color: #4556a9;
+}
+.radarOthers .radarStock {
+  padding: 10px 0 15px;
+}
+.radarAudit {
+  font-size: 12px;
+  padding: 10px 20px 16px;
+}
+.radarVoid {
+  padding: 16px 20px;
+}
+.radarRules summary {
+  font-weight: 600;
+}
+.radarReview article {
+  padding-top: 13px;
+}
+.radarReview h3 {
+  font-size: 15px;
+}
+.radarReview summary {
+  color: var(--blue);
+  font-size: 13px;
+  margin-top: 7px;
+}
+.radarReturn {
+  margin-bottom: 18px;
+}
+@media (max-width: 1100px) {
+  .radarFirst,
+  .radarSectorHead {
+    padding: 14px;
+  }
+  .radarOthers {
+    padding: 0 14px;
+  }
+  .radarGrid {
+    gap: 10px;
+  }
+  .radarHeat {
+    gap: 4px;
+  }
+  .radarHeat > div {
+    gap: 2px;
+  }
+  .radarHeat small {
+    font-size: 10px;
+  }
+}
+@media (max-width: 930px) {
+  .radarGrid {
+    grid-template-columns: 1fr;
+  }
+  .radarHeat > div {
+    max-width: 100px;
+  }
+  .radarPage .radarReason {
+    min-height: 0;
+  }
+  .radarFirst,
+  .radarSectorHead,
+  .radarPortfolio,
+  .radarRules,
+  .radarReview {
+    padding: 16px;
+  }
+  .radarOthers {
+    padding: 0 16px;
+  }
+  .radarPage .radarOpen {
+    max-width: 320px;
+  }
+}
+@media (max-width: 500px) {
+  .radarPortfolio .row {
+    gap: 7px;
+  }
+  .radarPortfolio button {
+    padding: 0 9px;
+  }
+  .radarList strong {
+    width: 100%;
+  }
+  .radarPage .radarName {
+    font-size: 16px;
+  }
+  .radarHeat small {
+    font-size: 10px;
+  }
+  .radarPage h2 {
+    font-size: 16px;
+  }
+}
+
+.radarCompare {
+  border-left: 3px solid #b4c3f9;
+  padding-left: 9px;
+  min-height: 3.5em;
+}

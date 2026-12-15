@@ -1,0 +1,68 @@
+.exitStudy {
+  margin-top: 18px;
+  border-top: 1px solid var(--line);
+  padding-top: 16px;
+}
+.exitStudy .trendTable {
+  margin: 12px 0;
+}
+.exitStudy .trendTable tbody tr {
+  cursor: pointer;
+}
+.exitStudy .trendTable tbody tr:hover,
+.exitStudy .exitCurrent {
+  background: #eef3ff;
+}
+.exitStudy .plain {
+  color: #314bc0;
+  font-weight: 600;
+}
+.exitStudy .plain[aria-pressed='true']::before {
+  content: '●';
+  color: var(--blue);
+}
+.exitNow {
+  background: #f3f6ff;
+  border-radius: 10px;
+  padding: 12px 16px;
+  line-height: 1.65;
+}
+.exitReport article {
+  font-size: 13px;
+  line-height: 1.75;
+}
+.exitReport b {
+  color: #324da9;
+}
+.exitLog td:nth-child(6) {
+  white-space: normal;
+  min-width: 240px;
+}
+.exitCutoff {
+  margin: 18px 0;
+}
+.exitCutoff > div {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(220px, 100%), 1fr));
+  gap: 10px;
+}
+.exitCutoff article {
+  border: 1px solid var(--line);
+  padding: 14px;
+  border-radius: 12px;
+}
+.exitCutoff b {
+  display: block;
+  margin-top: 6px;
+  color: #314bc0;
+  font-size: 18px;
+}
+.exitCutoff article p {
+  margin: 6px 0 0;
+}
+.exitHint {
+  padding: 10px 13px;
+  background: #f3f6ff;
+  border-radius: 8px;
+  font-variant-numeric: tabular-nums;
+}

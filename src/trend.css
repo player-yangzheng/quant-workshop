@@ -1,0 +1,236 @@
+.trendDesk {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 18px;
+  padding-bottom: 74px;
+}
+.trendDesk .heading {
+  margin-bottom: 0;
+}
+.trendDesk .panel {
+  padding: 22px;
+  min-width: 0;
+}
+.trendDesk h2 {
+  font-size: 18px;
+}
+.trendDesk h2 svg,
+.trendStart > svg {
+  color: var(--blue);
+}
+.trendDesk p,
+.trendDesk small,
+.trendCheck span,
+.trendOptions {
+  color: #596984;
+  line-height: 1.8;
+  font-size: 13px;
+}
+.trendDesk p {
+  margin-top: 6px;
+}
+.trendForm {
+  display: grid;
+  grid-template-columns: 1fr 1.2fr 1fr 1.2fr auto;
+  gap: 16px;
+  align-items: end;
+}
+.trendForm label {
+  display: grid;
+  gap: 8px;
+  font-size: 13px;
+  font-weight: 600;
+  min-width: 0;
+}
+.trendForm input,
+.trendForm select,
+.trendForm button {
+  width: 100%;
+  height: 42px;
+}
+.trendOptions {
+  margin-top: 14px;
+  gap: 12px 22px;
+}
+.trendOptions label {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  cursor: pointer;
+}
+.trendOptions input {
+  height: 16px;
+  width: 16px;
+  accent-color: var(--blue);
+  margin: 0;
+}
+.trendCols {
+  display: grid;
+  grid-template-columns: 1fr 1.25fr;
+  gap: 18px;
+}
+.trendDesk .trendVerdict {
+  background: linear-gradient(135deg, #fff, #eff4ff);
+}
+.trendAction {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  margin: 22px 0;
+  line-height: 1.65;
+}
+.trendAction strong {
+  font-size: 31px;
+  white-space: nowrap;
+  color: var(--blue);
+}
+.trendAction strong.riseInk {
+  color: #c83450;
+}
+.trendAction strong.fallInk {
+  color: #047661;
+}
+.trendCheck {
+  display: grid;
+  grid-template-columns: 18px 108px 1fr;
+  gap: 10px;
+  align-items: center;
+  font-size: 14px;
+  margin-top: 12px;
+}
+.trendCheck svg {
+  color: #96a0bc;
+}
+.trendCheck.pass svg {
+  color: #078971;
+}
+.trendMetrics {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  margin: 18px 0;
+  gap: 12px;
+}
+.trendMetrics div {
+  background: #f4f7fd;
+  border-radius: 12px;
+  padding: 15px;
+}
+.trendMetrics strong {
+  display: block;
+  font-size: 23px;
+  margin-top: 6px;
+  font-variant-numeric: tabular-nums;
+}
+.trendDesk .trendWarn {
+  color: #985500;
+}
+.trendLegend {
+  font-size: 13px;
+  margin-top: 15px;
+  gap: 15px;
+}
+.trendGraph {
+  overflow: hidden;
+  height: 345px;
+}
+.trendDesk details,
+.trendDesk article {
+  border-top: 1px solid var(--line);
+  margin-top: 16px;
+  padding-top: 16px;
+}
+.trendDesk summary {
+  cursor: pointer;
+  font-weight: 600;
+}
+.trendTable {
+  overflow: auto;
+}
+.trendDesk table {
+  table-layout: auto;
+  white-space: nowrap;
+  min-width: 100%;
+  text-align: left;
+}
+.trendDesk td,
+.trendDesk th {
+  padding: 10px;
+  font-size: 13px;
+}
+.trendDesk h3 {
+  font-size: 15px;
+  line-height: 1.65;
+  margin-top: 8px;
+}
+.trendNote {
+  margin-top: 12px;
+  background: #f4f6ff;
+  padding: 14px;
+  border-radius: 10px;
+  line-height: 1.8;
+}
+.trendStart {
+  text-align: center;
+  display: grid;
+  justify-items: center;
+  gap: 12px;
+}
+.trendStart > svg.lucide {
+  height: 38px;
+  width: 38px;
+  margin-top: 24px;
+}
+.trendStart p {
+  max-width: 480px;
+  margin-bottom: 18px;
+}
+@media (max-width: 950px) {
+  .trendCols {
+    grid-template-columns: 1fr;
+  }
+  .trendForm,
+  .trendMetrics {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .trendForm button {
+    grid-column: 1/-1;
+  }
+}
+@media (max-width: 600px) {
+  .trendDesk .panel {
+    padding: 14px;
+  }
+  .trendForm {
+    gap: 10px;
+  }
+  .trendForm input,
+  .trendForm select {
+    padding: 0 5px;
+    font-size: 12px;
+  }
+  .trendForm label {
+    font-size: 12px;
+  }
+  .trendCheck {
+    grid-template-columns: 18px 1fr;
+  }
+  .trendCheck span {
+    grid-column: 2;
+  }
+  .trendMetrics strong {
+    font-size: 18px;
+  }
+  .trendGraph {
+    height: 275px;
+  }
+  .trendAction {
+    flex-wrap: wrap;
+    gap: 6px;
+  }
+  .trendDesk h2 {
+    font-size: 16px;
+  }
+  .trendMetrics div {
+    padding: 10px;
+  }
+}

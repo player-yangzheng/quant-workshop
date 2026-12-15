@@ -1,0 +1,16 @@
+node_modules/
+dist/
+.venv/
+__pycache__/
+.env
+/sk.txt
+*.log
+.playwright-cli/
+apps/Fupan/data/
+apps/QuantLab/output/
+*.sqlite*
+*.db*
+.pytest_cache/
+*.pyc
+/data/feeds/
+/data/briefs/
